@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="power_units">
+        <item>kW</item>
+        <item>HP</item>
+    </string-array>
+    <string-array name="currencies">
+        <item>RUB</item>
+        <item>USD</item>
+        <item>EUR</item>
+        <item>CNY</item>
+    </string-array>
+</resources>
