@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 用户类型 -->
+        <TextView android:text="① 用户类型" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+        <RadioGroup android:id="@+id/userTypeGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/personal" android:text="个人自用" />
+            <RadioButton android:id="@+id/resale" android:text="个人转售" />
+            <RadioButton android:id="@+id/legal" android:text="法人" />
+        </RadioGroup>
+
+        <!-- 汽车年龄 -->
+        <TextView android:text="② 汽车年龄" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textStyle="bold"/>
+        <RadioGroup android:id="@+id/ageGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/age3" android:text="三年以内" />
+            <RadioButton android:id="@+id/age35" android:text="三至五年" />
+            <RadioButton android:id="@+id/age57" android:text="五至七年" />
+            <RadioButton android:id="@+id/age7" android:text="七年以上" />
+        </RadioGroup>
+
+        <!-- 发动机类型 -->
+        <TextView android:text="③ 发动机类型" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textStyle="bold"/>
+        <RadioGroup android:id="@+id/engineGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/enginePetrol" android:text="汽油" />
+            <RadioButton android:id="@+id/engineDiesel" android:text="柴油" />
+            <RadioButton android:id="@+id/engineElectric" android:text="纯电" />
+            <RadioButton android:id="@+id/engineHybrid" android:text="混动" />
+            <RadioButton android:id="@+id/engineRange" android:text="增程" />
+        </RadioGroup>
+
+        <!-- 功率 -->
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <EditText android:id="@+id/powerInput" android:layout_width="0dp" android:layout_weight="1" android:inputType="numberDecimal" android:hint="功率数值" />
+            <Spinner android:id="@+id/powerUnitSpinner" android:layout_width="wrap_content" />
+        </LinearLayout>
+        <TextView android:text="换算：1 kW = 1.35962 HP" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp"/>
+
+        <!-- 排量 -->
+        <EditText android:id="@+id/displacementInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="发动机排量 (cm³)，1L=1000cm³" android:layout_marginTop="16dp"/>
+
+        <!-- 汽车成本 -->
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <EditText android:id="@+id/costInput" android:layout_width="0dp" android:layout_weight="1" android:inputType="numberDecimal" android:hint="汽车成本" />
+            <Spinner android:id="@+id/currencySpinner" android:layout_width="wrap_content" />
+        </LinearLayout>
+
+        <!-- 汇率显示 -->
+        <TextView android:id="@+id/rateDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="加载汇率中..." />
+
+        <!-- 计算按钮 -->
+        <Button android:id="@+id/calcButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="计算" android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
